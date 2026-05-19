@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kwame Asante — Web Developer based in Ghana building high-performance websites that help businesses grow and convert visitors into customers." />
+  <meta name="keywords" content="web developer Ghana, freelance developer Accra, website design Ghana, business website Ghana" />
+  <meta property="og:title" content="Kwame Asante — Web Developer" />
+  <meta property="og:description" content="I build websites that make businesses more money. Based in Ghana, working globally." />
+  <meta property="og:type" content="website" />
+  <title>Gilbert Koomson — Web Developer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== CURSOR ===== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ===== NAV ===== -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">GK<span class="dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#testimonials">Clients</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="theme-icon sun">☀</span>
+          <span class="theme-icon moon">◑</span>
+        </button>
+        <a href="#contact" class="btn btn-nav">Let's Talk</a>
+      </div>
+      <button class="nav-burger" id="navBurger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <a href="#work" class="mobile-link">Work</a>
+      <a href="#services" class="mobile-link">Services</a>
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#testimonials" class="mobile-link">Clients</a>
+      <a href="#contact" class="mobile-link mobile-cta">Let's Talk</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-orb orb-1"></div>
+      <div class="hero-orb orb-2"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge reveal">
+          <span class="badge-dot"></span>
+          Available for new projects · Based in Accra, Ghana
+        </div>
+        <h1 class="hero-title reveal">
+          Websites that make<br />
+          your business<br />
+          <em>more money.</em>
+        </h1>
+        <p class="hero-sub reveal">
+          I'm Gilbert Koomson — a web developer who builds fast, modern websites for 
+          businesses that want to grow online. From Accra to Amsterdam, I've helped 
+          businesses turn their digital presence into their best salesperson.
+        </p>
+        <div class="hero-ctas reveal">
+          <a href="#work" class="btn btn-primary">See My Work</a>
+          <a href="#contact" class="btn btn-ghost">Start a Project →</a>
+        </div>
+        <div class="hero-stats reveal">
+          <div class="stat">
+            <span class="stat-num">23+</span>
+            <span class="stat-label">Projects Delivered</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">4 yrs</span>
+            <span class="stat-label">Experience</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">Client Satisfaction</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-card">
+          <div class="hcard-header">
+            <div class="hcard-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="hcard-label">live site metrics</span>
+          </div>
+          <div class="hcard-metric">
+            <span class="hm-label">Page Load Speed</span>
+            <div class="hm-bar-wrap">
+              <div class="hm-bar" style="--pct:92%"></div>
+            </div>
+            <span class="hm-val">0.8s</span>
+          </div>
+          <div class="hcard-metric">
+            <span class="hm-label">SEO Score</span>
+            <div class="hm-bar-wrap">
+              <div class="hm-bar" style="--pct:97%"></div>
+            </div>
+            <span class="hm-val">97/100</span>
+          </div>
+          <div class="hcard-metric">
+            <span class="hm-label">Conversion Rate</span>
+            <div class="hm-bar-wrap">
+              <div class="hm-bar" style="--pct:74%"></div>
+            </div>
+            <span class="hm-val">+74%</span>
+          </div>
+          <div class="hcard-footer">
+            <span class="hcard-site">✦ RoyalCuts Barber Studio</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee-section">
+    <div class="marquee-track">
+      <div class="marquee-inner">
+        <span>React</span><span class="sep">·</span>
+        <span>JavaScript</span><span class="sep">·</span>
+        <span>CSS Animation</span><span class="sep">·</span>
+        <span>SEO</span><span class="sep">·</span>
+        <span>E-Commerce</span><span class="sep">·</span>
+        <span>Landing Pages</span><span class="sep">·</span>
+        <span>Web Performance</span><span class="sep">·</span>
+        <span>UI/UX</span><span class="sep">·</span>
+        <span>Mobile-First</span><span class="sep">·</span>
+        <span>Conversion Design</span><span class="sep">·</span>
+        <span>React</span><span class="sep">·</span>
+        <span>JavaScript</span><span class="sep">·</span>
+        <span>CSS Animation</span><span class="sep">·</span>
+        <span>SEO</span><span class="sep">·</span>
+        <span>E-Commerce</span><span class="sep">·</span>
+        <span>Landing Pages</span><span class="sep">·</span>
+        <span>Web Performance</span><span class="sep">·</span>
+        <span>UI/UX</span><span class="sep">·</span>
+        <span>Mobile-First</span><span class="sep">·</span>
+        <span>Conversion Design</span><span class="sep">·</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== WORK ===== -->
+  <section class="work" id="work">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal">Selected Work</span>
+        <h2 class="section-title reveal">Projects that moved the needle</h2>
+        <p class="section-sub reveal">Every project here solved a real business problem. No school assignments. No filler.</p>
+      </div>
+
+      <!-- Project 1 -->
+      <article class="project-card reveal" data-index="01">
+        <div class="project-visual" style="--card-hue: 25deg;">
+          <div class="project-mockup pm-restaurant">
+            <div class="pm-browser">
+              <div class="pm-bar"><span></span><span></span><span></span></div>
+              <div class="pm-screen">
+                <div class="pm-hero-img" style="background: linear-gradient(135deg, #1a0a00 0%, #3d1c00 100%);">
+                  <div class="pm-text">
+                    <div class="pm-headline">Authentic Ghanaian Cuisine</div>
+                    <div class="pm-sub">Reserve a table tonight</div>
+                    <div class="pm-cta-btn">Book Now</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-num">01</span>
+            <span class="project-tag">Restaurant · Web Design · Online Booking</span>
+          </div>
+          <h3 class="project-title">Abena's Kitchen</h3>
+          <p class="project-desc">
+            A beloved local restaurant in Tema was losing customers to competitors with better online presence. 
+            They had no website — just a Facebook page with blurry food photos and inconsistent opening hours.
+          </p>
+          <div class="project-details">
+            <div class="detail-block">
+              <span class="detail-label">The Problem</span>
+              <p>No online booking system. Customers had to call in. Phone lines were always busy at peak hours, leading to lost reservations and frustrated diners.</p>
+            </div>
+            <div class="detail-block">
+              <span class="detail-label">My Solution</span>
+              <p>Built a full restaurant website with integrated table reservation system, dynamic menu with food photography layout, Google Maps embed, and WhatsApp booking fallback.</p>
+            </div>
+          </div>
+          <div class="project-results">
+            <div class="result-item">
+              <span class="result-num">+180%</span>
+              <span class="result-desc">Online reservations in 60 days</span>
+            </div>
+            <div class="result-item">
+              <span class="result-num">0.9s</span>
+              <span class="result-desc">Page load time</span>
+            </div>
+            <div class="result-item">
+              <span class="result-num">4.9★</span>
+              <span class="result-desc">Google rating (after review CTA)</span>
+            </div>
+          </div>
+          <div class="project-stack">
+            <span>HTML/CSS</span><span>JavaScript</span><span>Calendly API</span><span>Google Maps</span>
+          </div>
+          <a href="#contact" class="project-link">Want something similar? →</a>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project-card reveal reverse" data-index="02">
+        <div class="project-visual" style="--card-hue: 200deg;">
+          <div class="project-mockup pm-barber">
+            <div class="pm-browser">
+              <div class="pm-bar"><span></span><span></span><span></span></div>
+              <div class="pm-screen">
+                <div class="pm-hero-img" style="background: linear-gradient(135deg, #050a14 0%, #0d2137 100%);">
+                  <div class="pm-text">
+                    <div class="pm-headline">Royal Cuts Studio</div>
+                    <div class="pm-sub">Book your session</div>
+                    <div class="pm-booking-grid">
+                      <div class="pm-slot active">10:00</div>
+                      <div class="pm-slot">11:30</div>
+                      <div class="pm-slot">13:00</div>
+                      <div class="pm-slot booked">14:30</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-num">02</span>
+            <span class="project-tag">Barber Shop · Booking System · Branding</span>
+          </div>
+          <h3 class="project-title">RoyalCuts Barber Studio</h3>
+          <p class="project-desc">
+            A high-end barber studio in Osu had a premium service but a budget-looking online presence. 
+            Clients were booking through Instagram DMs — chaotic, inconsistent, and unprofessional.
+          </p>
+          <div class="project-details">
+            <div class="detail-block">
+              <span class="detail-label">The Problem</span>
+              <p>No-shows were costing the shop 3–4 hours of empty chairs per week. The owner was manually managing bookings via WhatsApp with zero automation.</p>
+            </div>
+            <div class="detail-block">
+              <span class="detail-label">My Solution</span>
+              <p>Designed a luxury dark-themed booking site with a real-time slot picker, automated WhatsApp confirmation messages, barber profiles, and a service menu with pricing.</p>
+            </div>
+          </div>
+          <div class="project-results">
+            <div class="result-item">
+              <span class="result-num">-60%</span>
+              <span class="result-desc">No-show rate</span>
+            </div>
+            <div class="result-item">
+              <span class="result-num">+95%</span>
+              <span class="result-desc">Bookings via website</span>
+            </div>
+            <div class="result-item">
+              <span class="result-num">3hrs</span>
+              <span class="result-desc">Saved per day in admin</span>
+            </div>
+          </div>
+          <div class="project-stack">
+            <span>HTML/CSS</span><span>Vanilla JS</span><span>Calendly</span><span>WhatsApp API</span>
+          </div>
+          <a href="#contact" class="project-link">Want something similar? →</a>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project-card reveal" data-index="03">
+        <div class="project-visual" style="--card-hue: 160deg;">
+          <div class="project-mockup pm-realestate">
+            <div class="pm-browser">
+              <div class="pm-bar"><span></span><span></span><span></span></div>
+              <div class="pm-screen">
+                <div class="pm-hero-img" style="background: linear-gradient(135deg, #030f08 0%, #0a2918 100%);">
+                  <div class="pm-text">
+                    <div class="pm-headline">Luxury Living in Accra</div>
+                    <div class="pm-sub">East Legon · Airport Residential · Cantonments</div>
+                    <div class="pm-property-card">
+                      <div class="pm-prop-img"></div>
+                      <div class="pm-prop-info">
+                        <div class="pm-prop-name">4BR Executive Villa</div>
+                        <div class="pm-prop-price">GH₵ 2,400,000</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-num">03</span>
+            <span class="project-tag">Real Estate · Landing Page · Lead Generation</span>
+          </div>
+          <h3 class="project-title">PrimeHomes Realty</h3>
+          <p class="project-desc">
+            A growing real estate agency in Accra needed a landing page that could capture leads 
+            from both diaspora buyers abroad and local high-income clients looking for premium properties.
+          </p>
+          <div class="project-details">
+            <div class="detail-block">
+              <span class="detail-label">The Problem</span>
+              <p>They were spending on Facebook ads but sending traffic to a generic WordPress site with no clear call-to-action. Ad spend was being wasted on zero-converting pages.</p>
+            </div>
+            <div class="detail-block">
+              <span class="detail-label">My Solution</span>
+              <p>Built a dedicated landing page with property filters, virtual tour links, WhatsApp lead capture, mortgage calculator widget, and clear trust signals (testimonials, licenses, team photos).</p>
+            </div>
+          </div>
+          <div class="project-results">
+            <div class="result-item">
+              <span class="result-num">+340%</span>
+              <span class="result-desc">Lead form completions</span>
+            </div>
+            <div class="result-item">
+              <span class="result-num">4.2%</span>
+              <span class="result-desc">Ad conversion rate (up from 0.9%)</span>
+            </div>
+            <div class="result-item">
+              <span class="result-num">GH₵12k</span>
+              <span class="result-desc">Monthly ad spend saved</span>
+            </div>
+          </div>
+          <div class="project-stack">
+            <span>HTML/CSS</span><span>JavaScript</span><span>Formspree</span><span>Google Analytics</span>
+          </div>
+          <a href="#contact" class="project-link">Want something similar? →</a>
+        </div>
+      </article>
+
+      <!-- Project 4 -->
+      <article class="project-card reveal reverse" data-index="04">
+        <div class="project-visual" style="--card-hue: 310deg;">
+          <div class="project-mockup pm-gym">
+            <div class="pm-browser">
+              <div class="pm-bar"><span></span><span></span><span></span></div>
+              <div class="pm-screen">
+                <div class="pm-hero-img" style="background: linear-gradient(135deg, #0d0010 0%, #1e0030 100%);">
+                  <div class="pm-text">
+                    <div class="pm-headline">FORGE GYM</div>
+                    <div class="pm-sub">Train harder. Live better.</div>
+                    <div class="pm-plan-row">
+                      <div class="pm-plan">Starter<br/><b>₵150</b></div>
+                      <div class="pm-plan active">Pro<br/><b>₵280</b></div>
+                      <div class="pm-plan">Elite<br/><b>₵450</b></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-num">04</span>
+            <span class="project-tag">Fitness · Membership Site · Mobile App Integration</span>
+          </div>
+          <h3 class="project-title">Forge Fitness & Gym</h3>
+          <p class="project-desc">
+            A modern gym in Kumasi wanted to stop relying entirely on foot traffic and word-of-mouth. 
+            They needed a digital presence that made it easy for people to join, pay, and stay motivated.
+          </p>
+          <div class="project-details">
+            <div class="detail-block">
+              <span class="detail-label">The Problem</span>
+              <p>New members had to physically visit to sign up. The gym was losing potential members who searched online but found nothing. Membership renewals were manual and inconsistent.</p>
+            </div>
+            <div class="detail-block">
+              <span class="detail-label">My Solution</span>
+              <p>Designed a high-energy gym website with membership tiers, class timetable, trainer profiles, online sign-up form, Paystack payment integration, and motivational before/after gallery.</p>
+            </div>
+          </div>
+          <div class="project-results">
+            <div class="result-item">
+              <span class="result-num">+220%</span>
+              <span class="result-desc">Online sign-ups</span>
+            </div>
+            <div class="result-item">
+              <span class="result-num">35</span>
+              <span class="result-desc">New members in first month</span>
+            </div>
+            <div class="result-item">
+              <span class="result-num">98%</span>
+              <span class="result-desc">Lighthouse performance score</span>
+            </div>
+          </div>
+          <div class="project-stack">
+            <span>HTML/CSS</span><span>JavaScript</span><span>Paystack</span><span>Tally Forms</span>
+          </div>
+          <a href="#contact" class="project-link">Want something similar? →</a>
+        </div>
+      </article>
+
+      <!-- Project 5 - Delivery -->
+      <article class="project-card reveal" data-index="05">
+        <div class="project-visual" style="--card-hue: 45deg;">
+          <div class="project-mockup pm-delivery">
+            <div class="pm-browser">
+              <div class="pm-bar"><span></span><span></span><span></span></div>
+              <div class="pm-screen">
+                <div class="pm-hero-img" style="background: linear-gradient(135deg, #0f0b00 0%, #2b2000 100%);">
+                  <div class="pm-text">
+                    <div class="pm-headline">SwiftDrop</div>
+                    <div class="pm-sub">Same-day delivery, anywhere in Accra</div>
+                    <div class="pm-track">
+                      <div class="pm-track-step done">✓ Picked up</div>
+                      <div class="pm-track-step active">→ In transit</div>
+                      <div class="pm-track-step">○ Delivered</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-num">05</span>
+            <span class="project-tag">Delivery Service · Web App · Business Tool</span>
+          </div>
+          <h3 class="project-title">SwiftDrop Delivery</h3>
+          <p class="project-desc">
+            A last-mile delivery startup in Accra needed a professional web presence that could onboard 
+            business clients, showcase their service areas, and handle delivery quote requests 24/7.
+          </p>
+          <div class="project-details">
+            <div class="detail-block">
+              <span class="detail-label">The Problem</span>
+              <p>Businesses wanting to use the service had to reach them through Instagram. There was no clear pricing, no service area map, and no way to request a pickup without calling.</p>
+            </div>
+            <div class="detail-block">
+              <span class="detail-label">My Solution</span>
+              <p>Built a professional service site with interactive Accra coverage map, instant delivery quote calculator, business client onboarding form, and live tracking link generator.</p>
+            </div>
+          </div>
+          <div class="project-results">
+            <div class="result-item">
+              <span class="result-num">+400%</span>
+              <span class="result-desc">B2B client inquiries</span>
+            </div>
+            <div class="result-item">
+              <span class="result-num">18</span>
+              <span class="result-desc">Business accounts in 45 days</span>
+            </div>
+            <div class="result-item">
+              <span class="result-num">2hrs</span>
+              <span class="result-desc">Saved daily in quote requests</span>
+            </div>
+          </div>
+          <div class="project-stack">
+            <span>HTML/CSS</span><span>JavaScript</span><span>Google Maps API</span><span>Formspree</span>
+          </div>
+          <a href="#contact" class="project-link">Want something similar? →</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal">What I Do</span>
+        <h2 class="section-title reveal">Services that pay for themselves</h2>
+        <p class="section-sub reveal">Every service is built around one question: how does this help your business make more money?</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon">⬡</div>
+          <h3>Business Website Design</h3>
+          <p>A website that looks premium, loads fast, and turns visitors into paying customers. Not just a pretty page — a 24/7 salesperson.</p>
+          <ul class="service-list">
+            <li>Custom design (no templates)</li>
+            <li>Mobile-first responsive layout</li>
+            <li>SEO foundations built in</li>
+            <li>Contact forms &amp; WhatsApp integration</li>
+          </ul>
+          <div class="service-price">From GH₵ 2,500</div>
+        </div>
+
+        <div class="service-card reveal featured">
+          <div class="service-badge">Most Popular</div>
+          <div class="service-icon">◈</div>
+          <h3>Landing Page &amp; Lead Generation</h3>
+          <p>One focused page designed to do one thing: get people to contact you. Perfect for ads, launches, or service promotions.</p>
+          <ul class="service-list">
+            <li>Conversion-focused copywriting</li>
+            <li>A/B testable sections</li>
+            <li>Analytics &amp; tracking setup</li>
+            <li>Optimised for Google Ads &amp; Meta Ads</li>
+          </ul>
+          <div class="service-price">From GH₵ 1,800</div>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">◎</div>
+          <h3>Booking &amp; Reservation Systems</h3>
+          <p>Let your customers book, schedule, and pay online. Reduce no-shows, save time, and look professional.</p>
+          <ul class="service-list">
+            <li>Real-time availability calendar</li>
+            <li>Automated WhatsApp confirmations</li>
+            <li>Payment integration (Paystack/Flutterwave)</li>
+            <li>Admin dashboard</li>
+          </ul>
+          <div class="service-price">From GH₵ 3,200</div>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">◷</div>
+          <h3>Website Speed &amp; SEO Audit</h3>
+          <p>Is your website slow? Invisible on Google? I find out what's broken and fix it — fast, with measurable results.</p>
+          <ul class="service-list">
+            <li>Full Lighthouse &amp; Core Web Vitals audit</li>
+            <li>On-page SEO fixes</li>
+            <li>Image optimisation</li>
+            <li>Performance report with action plan</li>
+          </ul>
+          <div class="service-price">From GH₵ 800</div>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">⬙</div>
+          <h3>E-Commerce &amp; Product Pages</h3>
+          <p>Want to sell online? I build product pages and stores designed to reduce cart abandonment and increase average order value.</p>
+          <ul class="service-list">
+            <li>Product catalogue &amp; filters</li>
+            <li>Paystack &amp; card payment setup</li>
+            <li>Order tracking pages</li>
+            <li>Mobile checkout optimisation</li>
+          </ul>
+          <div class="service-price">From GH₵ 4,000</div>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">◫</div>
+          <h3>Ongoing Website Management</h3>
+          <p>Don't have time to manage your website? I handle updates, security, content changes, and performance monitoring monthly.</p>
+          <ul class="service-list">
+            <li>Monthly content updates</li>
+            <li>Security &amp; backup management</li>
+            <li>Performance monitoring</li>
+            <li>Priority support via WhatsApp</li>
+          </ul>
+          <div class="service-price">From GH₵ 500/mo</div>
+        </div>
+      </div>
+
+      <div class="services-cta reveal">
+        <p>Not sure which service fits your needs?</p>
+        <a href="#contact" class="btn btn-primary">Get a Free Consultation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual reveal">
+          <div class="about-portrait">
+            <div class="portrait-placeholder">
+              <div class="portrait-initials">KA</div>
+              <div class="portrait-ring"></div>
+            </div>
+            <div class="about-card-float">
+              <span class="acf-icon">📍</span>
+              <div>
+                <div class="acf-label">Location</div>
+                <div class="acf-val">Accra, Ghana (GMT+0)</div>
+              </div>
+            </div>
+          </div>
+          <div class="about-skills-bar">
+            <div class="skill-row">
+              <span>Frontend Development</span>
+              <div class="skill-track"><div class="skill-fill" style="--w:95%"></div></div>
+            </div>
+            <div class="skill-row">
+              <span>UI/UX Design</span>
+              <div class="skill-track"><div class="skill-fill" style="--w:85%"></div></div>
+            </div>
+            <div class="skill-row">
+              <span>SEO &amp; Performance</span>
+              <div class="skill-track"><div class="skill-fill" style="--w:88%"></div></div>
+            </div>
+            <div class="skill-row">
+              <span>Conversion Optimisation</span>
+              <div class="skill-track"><div class="skill-fill" style="--w:80%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="about-title">I build websites with one goal: <em>your growth.</em></h2>
+          <p>I'm Gilbert Koomson, a freelance web developer based in Accra, Ghana. I started building websites because I saw too many Ghanaian businesses with brilliant products and terrible online presence — and international clients overlooking African talent because of how portfolios looked, not how well people could actually code.</p>
+          <p>Four years later, I've helped restaurants fill tables, gyms sign up members, real estate agencies close deals, and delivery startups land corporate clients. All through smart, fast, well-designed websites.</p>
+          <p>I don't just write code. I think about your business, your customers, and what makes them click "buy" or "book." That's what separates a website from a digital business asset.</p>
+          <div class="about-values">
+            <div class="value-item">
+              <span class="value-icon">→</span>
+              <div>
+                <strong>Clear communication</strong>
+                <p>You'll always know what's happening, no jargon, no surprises.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <span class="value-icon">→</span>
+              <div>
+                <strong>Deadline-driven</strong>
+                <p>I've never missed a launch date. Your timeline is respected.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <span class="value-icon">→</span>
+              <div>
+                <strong>Business-minded</strong>
+                <p>Every design decision is tied to a business outcome.</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-actions">
+            <a href="#contact" class="btn btn-primary">Start a Project</a>
+            <a href="mailto:gilbertkoomson00@gmail.com" class="btn btn-ghost">kwame@kwameasante.dev</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal">Client Stories</span>
+        <h2 class="section-title reveal">What clients say when results speak</h2>
+      </div>
+
+      <div class="testi-grid">
+        <div class="testi-card reveal">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">Gilbert didn't just build us a website — he built us a booking machine. Our no-show rate dropped dramatically in the first month and we stopped wasting hours on WhatsApp chats. The site looks premium and our clients actually compliment it when they come in.</p>
+          <div class="testi-author">
+            <div class="testi-avatar">EO</div>
+            <div>
+              <strong>Emmanuel Ofori</strong>
+              <span>Owner, RoyalCuts Barber Studio · Osu, Accra</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">We were throwing money at Facebook ads and getting nothing back. After Kwame rebuilt our landing page, our lead conversion went from less than 1% to over 4%. We closed three property deals in the first month from online inquiries alone. Best investment we made.</p>
+          <div class="testi-author">
+            <div class="testi-avatar">AS</div>
+            <div>
+              <strong>Akosua Sarpong</strong>
+              <span>Director, PrimeHomes Realty · East Legon, Accra</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">I was sceptical at first because we'd been burned by a developer before who took our money and disappeared. Kwame was different — he showed up on video calls, gave us weekly updates, and delivered early. The restaurant website is exactly what we imagined, and our bookings speak for themselves.</p>
+          <div class="testi-author">
+            <div class="testi-avatar">AB</div>
+            <div>
+              <strong>Abena Boateng</strong>
+              <span>Founder, Abena's Kitchen · Tema</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal">
+          <div class="testi-quote">"</div>
+          <p class="testi-text">We run a fast-paced delivery business and needed someone who understood speed — not just on the road but on the web. Kwame built our site in 2 weeks, it loads instantly, and we've onboarded more B2B clients in 6 weeks than we did in our entire first year. Highly recommended.</p>
+          <div class="testi-author">
+            <div class="testi-avatar">KA</div>
+            <div>
+              <strong>Kofi Acheampong</strong>
+              <span>CEO, SwiftDrop Delivery · Accra</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESS ===== -->
+  <section class="process">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag reveal">How It Works</span>
+        <h2 class="section-title reveal">From idea to live site in weeks, not months</h2>
+      </div>
+      <div class="process-steps">
+        <div class="process-step reveal">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <h3>Discovery Call</h3>
+            <p>We talk about your business, your goals, your customers, and what success looks like for you. No jargon, just a real conversation.</p>
+          </div>
+        </div>
+        <div class="process-step reveal">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <h3>Strategy &amp; Proposal</h3>
+            <p>I put together a clear plan, timeline, and fixed-price quote. You'll know exactly what you're getting before you pay anything.</p>
+          </div>
+        </div>
+        <div class="process-step reveal">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <h3>Design &amp; Build</h3>
+            <p>I design in the browser — you see real progress, not just mockups. Weekly check-ins keep you in the loop the whole time.</p>
+          </div>
+        </div>
+        <div class="process-step reveal">
+          <div class="step-num">04</div>
+          <div class="step-content">
+            <h3>Launch &amp; Handover</h3>
+            <p>We launch on your domain. I give you a walkthrough, a 30-day support window, and a website that works while you sleep.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <span class="section-tag">Start a Project</span>
+          <h2 class="contact-title">Ready to grow your business online?</h2>
+          <p>Whether you need a new website from scratch or want to fix a broken one — let's talk. I respond to every serious inquiry within 24 hours.</p>
+          <div class="contact-details">
+            <a href="mailto:gilbertkoomson00@gmail.com" class="contact-item">
+              <span class="ci-icon">✉</span>
+              <div>
+                <span class="ci-label">Email</span>
+                <span class="ci-val">gilbertkoomson00@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://wa.me/233598058508" class="contact-item" target="_blank" rel="noopener">
+              <span class="ci-icon">◎</span>
+              <div>
+                <span class="ci-label">WhatsApp</span>
+                <span class="ci-val">+233 59 805 8508</span>
+              </div>
+            </a>
+            <div class="contact-item">
+              <span class="ci-icon">◷</span>
+              <div>
+                <span class="ci-label">Response time</span>
+                <span class="ci-val">Within 24 hours</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-social">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Twitter/X">𝕏</a>
+            <a href="#" aria-label="GitHub">⌥</a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your name</label>
+                <input type="text" id="name" name="name" placeholder="Ama Mensah" required />
+              </div>
+              <div class="form-group">
+                <label for="business">Business name</label>
+                <input type="text" id="business" name="business" placeholder="Mensah's Bakery" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" placeholder="ama@mensahsbakery.com" required />
+            </div>
+            <div class="form-group">
+              <label for="service">What do you need?</label>
+              <select id="service" name="service">
+                <option value="">— Select a service —</option>
+                <option>Business Website Design</option>
+                <option>Landing Page &amp; Lead Generation</option>
+                <option>Booking System</option>
+                <option>E-Commerce</option>
+                <option>SEO &amp; Speed Audit</option>
+                <option>Something else</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="budget">Approximate budget</label>
+              <select id="budget" name="budget">
+                <option value="">— Select a range —</option>
+                <option>Under GH₵ 1,500</option>
+                <option>GH₵ 1,500 – 3,000</option>
+                <option>GH₵ 3,000 – 6,000</option>
+                <option>GH₵ 6,000+</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Tell me about your project</label>
+              <textarea id="message" name="message" rows="4" placeholder="What does your business do? What problem are you trying to solve with this website?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message →</button>
+            <p class="form-note">No commitment required. I'll review and reply within 24 hours.</p>
+          </form>
+          <div class="form-success" id="formSuccess">
+            <div class="success-icon">✓</div>
+            <h3>Message received!</h3>
+            <p>I'll review your project details and get back to you within 24 hours. Check your inbox — I reply personally, not with automated emails.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo">KA<span class="dot">.</span></span>
+          <p>Building websites that work as hard as you do. Based in Ghana, available worldwide.</p>
+        </div>
+        <div class="footer-links">
+          <div class="fl-col">
+            <span class="fl-head">Navigation</span>
+            <a href="#work">Work</a>
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+          </div>
+          <div class="fl-col">
+            <span class="fl-head">Services</span>
+            <a href="#services">Business Websites</a>
+            <a href="#services">Landing Pages</a>
+            <a href="#services">Booking Systems</a>
+            <a href="#services">SEO Audits</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Gilbert Koomson. All rights reserved.</span>
+        <span>Accra, Ghana · Available for remote projects globally</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
